@@ -12,10 +12,9 @@
 
 -  Studying **Mathematics & Computer Science**, focused on probability, statistical inferences and computational methods.
 -  Building practical, hands-on projects to turn math concepts into working software
--  freeCodeCamp certified — *JavaScript Algorithms and Data Structures* & *Responsive Web Design*
--  Currently deep-diving into **Python**
 -  Long-term goal: **Quantitative finance**
-
+  
+                       Open to collaborations
 ---
 ### 🛠️ Tech Stack
 
@@ -74,15 +73,6 @@
 </div>
 
 ---
-
-### 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| **[Focus-tracker](https://github.com/valnasimiyu/Focus-tracker)** | A personal productivity tool to build study consistency and cut down phone/social media distraction |
-| **[bookmark-notebook-app](https://github.com/valnasimiyu/bookmark-notebook-app)** | A tool for saving, organizing, and revisiting bookmarks |
-| **[Email-Simulator](https://github.com/valnasimiyu/Email-Simulator)** | Command-line email simulator that mimics sending,receiving,storing and deleting emails without a real email server |
-
 ---
 
 ### 📫 Connect
