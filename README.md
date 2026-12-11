@@ -14,7 +14,7 @@
 -  Building practical, hands-on projects to turn math concepts into working software
 -  Long-term goal: **Quantitative finance**
   
-                       Open to collaborations
+   **Open to collaborations**
 ---
 ### 🛠️ Tech Stack
 
