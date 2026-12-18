@@ -12,6 +12,7 @@
 
 -  Studying **Mathematics & Computer Science**, focused on probability, statistical inferences and computational methods.
 -  Building practical, hands-on projects to turn math concepts into working software
+-  Currently focusing on **Data Analysis**
 -  Long-term goal: **Quantitative finance**
   
    **Open to collaborations**
@@ -80,8 +81,6 @@
 <div align="center">
 
 <a href="https://github.com/valnasimiyu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://instagram.com/_.val_.3"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://x.com/valuu3843087071"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
 <a href="mailto:wafulavalerian6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
