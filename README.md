@@ -12,10 +12,10 @@
 
 -  Studying **Mathematics & Computer Science**, focused on probability, statistical inferences and computational methods.
 -  Building practical, hands-on projects to turn math concepts into working software
--  freeCodeCamp certified — *JavaScript Algorithms and Data Structures* & *Responsive Web Design*
--  Currently deep-diving into **Python**
+-  Currently focusing on **Data Analysis**
 -  Long-term goal: **Quantitative finance**
-
+  
+   **Open to collaborations**
 ---
 ### 🛠️ Tech Stack
 
@@ -74,15 +74,6 @@
 </div>
 
 ---
-
-### 📌 Featured Projects
-
-| Project | Description |
-|---|---|
-| **[Focus-tracker](https://github.com/valnasimiyu/Focus-tracker)** | A personal productivity tool to build study consistency and cut down phone/social media distraction |
-| **[bookmark-notebook-app](https://github.com/valnasimiyu/bookmark-notebook-app)** | A tool for saving, organizing, and revisiting bookmarks |
-| **[Email-Simulator](https://github.com/valnasimiyu/Email-Simulator)** | Command-line email simulator that mimics sending,receiving,storing and deleting emails without a real email server |
-
 ---
 
 ### 📫 Connect
@@ -90,8 +81,6 @@
 <div align="center">
 
 <a href="https://github.com/valnasimiyu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://instagram.com/_.val_.3"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://x.com/valuu3843087071"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
 <a href="mailto:wafulavalerian6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
