@@ -13,7 +13,6 @@
 -  Studying **Mathematics & Computer Science**, focused on probability, statistical inferences and computational methods.
 -  Building practical, hands-on projects to turn math concepts into working software
 -  Currently focusing on **Data Analysis**
--  Long-term goal: **Quantitative finance**
   
    **Open to collaborations**
 ---
