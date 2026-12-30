@@ -89,4 +89,6 @@
 
 ---
 *"In God we trust. All others must bring data."*  - W. Edwards Deming
+
+*“Tidy datasets are all alike, but every messy dataset is messy in its own way.”* - Hadley Wickham
 ###### valnasimiyu © 2026
