@@ -15,8 +15,10 @@
 -  Currently focusing on **Data Analysis**
   
    **Open to collaborations**
+---
    
    *“Tidy datasets are all alike, but every messy dataset is messy in its own way.”* - Hadley Wickham
+   
 ---
 ### 🛠️ Tech Stack
 
@@ -96,4 +98,4 @@
 ---
 *"In God we trust. All others must bring data."*  - W. Edwards Deming
 
-###### valnasimiyu © 2026
+###### valnasimiyu © 2027
